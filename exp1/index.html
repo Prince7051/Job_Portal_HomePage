@@ -5,55 +5,96 @@
 
     <style>
         body {
-            font-family: Arial;
-            background-color: whitesmoke;
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
         }
 
         header {
             background-color: mediumslateblue;
             color: white;
-            padding: 10px;
+            padding: 20px;
             text-align: center;
         }
 
         nav {
-            background-color: lightgray;
-            padding: 8px;
-            margin-bottom: 10px;
+            background-color: white;
+            padding: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px black;
         }
 
         nav a {
-            margin-right: 10px;
+            margin: 0 15px;
             text-decoration: none;
-            color: black;
+            color: mediumslateblue;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
         }
 
         .box {
             background-color: white;
-            border: 1px solid gray;
-            padding: 10px;
-            margin: 10px;
+            border-radius: 6px;
+            padding: 15px;
+            margin: 15px;
+            box-shadow: 0 0 10px black;
         }
 
-        .job {
-            border: 1px solid gray;
+        .search input {
+            width: 100%;
             padding: 8px;
             margin-bottom: 10px;
         }
 
+        .job {
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+            padding: 12px 0;
+        }
+
+        .job:last-child {
+            border-bottom: none;
+        }
+
+        .job img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            margin-right: 15px;
+        }
+
+        .job-details {
+            flex: 1;
+        }
+
+        .job-details b {
+            font-size: 18px;
+        }
+
         button {
-            background-color: green;
+            background-color: mediumslateblue;
             color: white;
             border: none;
-            padding: 5px 10px;
-            margin-top: 5px;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: slateblue;
         }
 
         footer {
-            background-color: lightgray;
+            background-color: white;
             text-align: center;
-            padding: 8px;
-            margin-top: 10px;
+            padding: 10px;
+            margin-top: 20px;
+            box-shadow: 0 -2px 5px black;
         }
     </style>
 </head>
@@ -71,71 +112,82 @@
     <a href="#">Login</a>
 </nav>
 
-<div class="box">
-    <h2>Search Jobs</h2>
-    Skill:<br>
-    <input type="text"><br><br>
-    Location:<br>
-    <input type="text"><br><br>
-    <button>Search</button>
-</div>
+<div class="container">
 
-<div class="box">
-    <h2>Available Jobs</h2>
-
-    <div class="job">
-        <b>Software Engineer</b><br>
-        Company: TCS<br>
-        Location: Punjab<br>
-        <button>Apply</button>
+    <div class="box search">
+        <h2>Search Jobs</h2>
+        <input type="text" placeholder="Enter skill">
+        <input type="text" placeholder="Enter location">
+        <button>Search</button>
     </div>
 
-    <div class="job">
-        <b>Web Developer</b><br>
-        Company: Infosys<br>
-        Location: Chandigarh<br>
-        <button>Apply</button>
+    <div class="box">
+        <h2>Available Jobs</h2>
+
+        <div class="job">
+            <img src="C:\Users\HP\Downloads\TCS-Logo-Tata-consultancy-service.webp">
+            <div class="job-details">
+                <b>Software Engineer</b><br>
+                TCS • Punjab
+            </div>
+            <button>Apply</button>
+        </div>
+
+        <div class="job">
+            <img src="C:\Users\HP\Downloads\in6145i7cd-infosys-logo-infosys-logo-ai-openchain.png">
+            <div class="job-details">
+                <b>Web Developer</b><br>
+                Infosys • Chandigarh
+            </div>
+            <button>Apply</button>
+        </div>
+
+        <div class="job">
+            <img src="https://logos-world.net/wp-content/uploads/2023/01/Wipro-Logo.png">
+            <div class="job-details">
+                <b>Data Analyst</b><br>
+                Wipro • Hyderabad
+            </div>
+            <button>Apply</button>
+        </div>
+
+        <div class="job">
+            <img src="https://logos-world.net/wp-content/uploads/2020/06/Accenture-Symbol.png">
+            <div class="job-details">
+                <b>Java Developer</b><br>
+                Accenture • Delhi
+            </div>
+            <button>Apply</button>
+        </div>
+
+        <div class="job">
+            <img src="https://logos-world.net/wp-content/uploads/2022/06/Capgemini-Logo.jpg">
+            <div class="job-details">
+                <b>Python Developer</b><br>
+                Capgemini • Mumbai
+            </div>
+            <button>Apply</button>
+        </div>
+
     </div>
 
-    <div class="job">
-        <b>Data Analyst</b><br>
-        Company: Wipro<br>
-        Location: Hyderabad<br>
-        <button>Apply</button>
+    <div class="box">
+        <h2>Login</h2>
+        <input type="email" placeholder="Email"><br><br>
+        <input type="password" placeholder="Password"><br><br>
+        <button>Login</button>
     </div>
 
-    <div class="job">
-        <b>Java Developer</b><br>
-        Company: Accenture<br>
-        Location: Delhi<br>
-        <button>Apply</button>
+    <div class="box">
+        <h2>Upload Resume</h2>
+        <input type="file"><br><br>
+        <button>Upload</button>
     </div>
 
-    <div class="job">
-        <b>Python Developer</b><br>
-        Company: Capgemini<br>
-        Location: Mumbai<br>
-        <button>Apply</button>
-    </div>
-</div>
-
-<div class="box">
-    <h2>Login</h2>
-    Email:<br>
-    <input type="email"><br><br>
-    Password:<br>
-    <input type="password"><br><br>
-    <button>Login</button>
-</div>
-
-<div class="box">
-    <h2>Upload Resume</h2>
-    <input type="file"><br><br>
-    <button>Upload</button>
 </div>
 
 <footer>
-    <p>2026 Job Portal</p>
+    <p> Job Portal</p>
 </footer>
 
 </body>
